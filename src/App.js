@@ -9,6 +9,7 @@ function App() {
       <Login/>
       <Subscription/>
       <ChartComponent/>
+      
     </div>
   )
 }
